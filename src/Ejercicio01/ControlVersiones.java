@@ -9,6 +9,7 @@ public class ControlVersiones {
 		System.out.print("Introduce un número: ");
 		int numero = scanner.nextInt();
 		System.out.println("Has introducido el número: " + numero);
+		System.out.println("Cambio desde GitHub");
 	}
 
 }
