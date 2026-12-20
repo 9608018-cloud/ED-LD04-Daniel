@@ -10,6 +10,7 @@ public class ControlVersiones {
 		int numero = scanner.nextInt();
 		System.out.println("Has introducido el número: " + numero);
 		System.out.println("Cambio desde GitHub");
+		System.out.println("Segundo cambio en ramadatos");
 	}
 
 }
